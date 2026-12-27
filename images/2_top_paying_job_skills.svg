@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="364" viewBox="0 0 900 364" role="img" aria-label="Skills required by the top-paying jobs. SQL : 8; Python : 7; Tableau : 6; R : 4; Excel : 3; Pandas : 3; Snowflake : 3" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#191919">
+<rect x=".5" y=".5" width="899" height="363" rx="8" fill="#ffffff" stroke="#e7e7e7"/>
+<text x="28" y="40" font-size="20" font-weight="600">Skills required by the top-paying jobs</text>
+<text x="28" y="64" fill="#666666">Number of jobs asking for each skill, out of the 8 that list skills</text>
+<text x="118" y="113" text-anchor="end" xml:space="preserve">SQL</text>
+<path d="M130 97h661.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-661.0z" fill="#257de0"/>
+<text x="804.0" y="113" font-weight="600">8</text>
+<text x="118" y="149" text-anchor="end" xml:space="preserve">Python</text>
+<path d="M130 133h577.9a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-577.9z" fill="#257de0"/>
+<text x="720.9" y="149" font-weight="600">7</text>
+<text x="118" y="185" text-anchor="end" xml:space="preserve">Tableau</text>
+<path d="M130 169h494.8a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-494.8z" fill="#257de0"/>
+<text x="637.8" y="185" font-weight="600">6</text>
+<text x="118" y="221" text-anchor="end" xml:space="preserve">R</text>
+<path d="M130 205h328.5a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-328.5z" fill="#257de0"/>
+<text x="471.5" y="221" font-weight="600">4</text>
+<text x="118" y="257" text-anchor="end" xml:space="preserve">Excel</text>
+<path d="M130 241h245.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-245.4z" fill="#257de0"/>
+<text x="388.4" y="257" font-weight="600">3</text>
+<text x="118" y="293" text-anchor="end" xml:space="preserve">Pandas</text>
+<path d="M130 277h245.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-245.4z" fill="#257de0"/>
+<text x="388.4" y="293" font-weight="600">3</text>
+<text x="118" y="329" text-anchor="end" xml:space="preserve">Snowflake</text>
+<path d="M130 313h245.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-245.4z" fill="#257de0"/>
+<text x="388.4" y="329" font-weight="600">3</text>
+<path d="M130 90V342" stroke="#c2c2c2"/>
+</svg>

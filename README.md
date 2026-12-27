@@ -62,6 +62,11 @@ ORDER BY salary_year_avg DESC
 LIMIT 10;
 ```
 
+![Bar chart of the ten top-paying remote data analyst jobs](images/1_top_paying_jobs.svg)
+
+<details>
+<summary>View the data</summary>
+
 | Job title | Company | Average yearly salary |
 |---|---|---:|
 | Data Analyst | Mantys | $650,000 |
@@ -75,6 +80,8 @@ LIMIT 10;
 | Principal Data Analyst | SmartAsset | $186,000 |
 | ERM Data Analyst | Get It Recruit | $184,000 |
 
+</details>
+
 - **Wide range:** the top 10 run from $184,000 to $650,000. The Mantys posting is an outlier, at nearly twice the next salary.
 - **Seniority matters:** six of the ten titles are director, associate director or principal roles.
 
@@ -84,6 +91,11 @@ I put the first query in a CTE and joined it to the skills tables. Eight of the 
 
 Full query: [2_top_paying_job_skills.sql](project_sql/2_top_paying_job_skills.sql)
 
+![Bar chart of skills required by the top-paying jobs](images/2_top_paying_job_skills.svg)
+
+<details>
+<summary>View the data</summary>
+
 | Skill | Jobs (out of 8) |
 |---|---:|
 | SQL | 8 |
@@ -91,6 +103,8 @@ Full query: [2_top_paying_job_skills.sql](project_sql/2_top_paying_job_skills.sq
 | Tableau | 6 |
 | R | 4 |
 | Excel, Pandas, Snowflake | 3 each |
+
+</details>
 
 - **SQL and Python go together:** every job asks for SQL, and seven of the eight also ask for Python.
 - **Tableau leads Power BI, 6 to 2:** both jobs that mention Power BI also list Tableau.
@@ -114,6 +128,11 @@ ORDER BY demand_count DESC
 LIMIT 5;
 ```
 
+![Bar chart of the five most in-demand skills](images/3_in_demand_skills.svg)
+
+<details>
+<summary>View the data</summary>
+
 | Skill | Postings |
 |---|---:|
 | SQL | 7,291 |
@@ -121,6 +140,8 @@ LIMIT 5;
 | Python | 4,330 |
 | Tableau | 3,745 |
 | Power BI | 2,609 |
+
+</details>
 
 - **SQL is the clear leader:** it appears in about 55% of remote data analyst postings.
 - **The basics still count:** Excel ranks second, ahead of Python and the visualization tools.
@@ -130,6 +151,11 @@ LIMIT 5;
 I averaged the salary for each skill. Unlike the other queries, this one covers all data analyst postings with a salary, not only remote ones.
 
 Full query: [4_top_paying_skills](project_sql/4_top_paying_skills)
+
+![Bar chart of the ten skills with the highest average salary](images/4_top_paying_skills.svg)
+
+<details>
+<summary>View the data</summary>
 
 | Skill | Average salary | Postings with a salary |
 |---|---:|---:|
@@ -144,6 +170,8 @@ Full query: [4_top_paying_skills](project_sql/4_top_paying_skills)
 | Terraform | $146,734 | 3 |
 | Twilio | $138,500 | 2 |
 
+</details>
+
 - **Small samples dominate:** none of these skills appears in more than three postings with a salary, so the averages say little about typical pay. I added the posting counts to show this.
 - **Better-supported examples:** Kafka averages $129,999 across 40 postings and PyTorch $125,226 across 20, which suggests that engineering and machine learning skills can pay well.
 
@@ -152,6 +180,11 @@ Full query: [4_top_paying_skills](project_sql/4_top_paying_skills)
 I used two CTEs to combine demand and average salary for remote postings with a salary, keeping only skills that appear in more than 10 postings.
 
 Full query: [5_.optimal_skill.sql](project_sql/5_.optimal_skill.sql)
+
+![Scatter chart of skill demand against average salary](images/5_optimal_skills.svg)
+
+<details>
+<summary>View the data</summary>
 
 **Highest-paying skills**
 
@@ -175,6 +208,8 @@ Full query: [5_.optimal_skill.sql](project_sql/5_.optimal_skill.sql)
 | Tableau | 230 | $99,288 |
 | R | 148 | $100,499 |
 | Power BI | 110 | $97,431 |
+
+</details>
 
 - **Best balance:** Python, R and Tableau combine strong demand with average salaries of about $100,000.
 - **Cloud skills pay more:** Snowflake, Azure, BigQuery and AWS average between $108,000 and $113,000, but appear in far fewer postings.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="Most in-demand skills for remote data analysts. SQL : 7,291; Excel : 4,611; Python : 4,330; Tableau : 3,745; Power BI : 2,609" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#191919">
+<rect x=".5" y=".5" width="899" height="291" rx="8" fill="#ffffff" stroke="#e7e7e7"/>
+<text x="28" y="40" font-size="20" font-weight="600">Most in-demand skills for remote data analysts</text>
+<text x="28" y="64" fill="#666666">Number of 2023 remote postings mentioning each skill</text>
+<text x="118" y="113" text-anchor="end" xml:space="preserve">SQL</text>
+<path d="M130 97h661.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-661.0z" fill="#257de0"/>
+<text x="804.0" y="113" font-weight="600">7,291</text>
+<text x="118" y="149" text-anchor="end" xml:space="preserve">Excel</text>
+<path d="M130 133h416.6a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-416.6z" fill="#257de0"/>
+<text x="559.6" y="149" font-weight="600">4,611</text>
+<text x="118" y="185" text-anchor="end" xml:space="preserve">Python</text>
+<path d="M130 169h390.9a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-390.9z" fill="#257de0"/>
+<text x="533.9" y="185" font-weight="600">4,330</text>
+<text x="118" y="221" text-anchor="end" xml:space="preserve">Tableau</text>
+<path d="M130 205h337.6a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-337.6z" fill="#257de0"/>
+<text x="480.6" y="221" font-weight="600">3,745</text>
+<text x="118" y="257" text-anchor="end" xml:space="preserve">Power BI</text>
+<path d="M130 241h234.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-234.0z" fill="#257de0"/>
+<text x="377.0" y="257" font-weight="600">2,609</text>
+<path d="M130 90V270" stroke="#c2c2c2"/>
+</svg>
