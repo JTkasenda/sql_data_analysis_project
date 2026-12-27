@@ -1,0 +1,15 @@
+SELECT 
+    skills,
+    ROUND(AVG(jpf.salary_year_avg),2) AS salary_avg
+FROM job_postings_fact jpf
+INNER JOIN skills_job_dim AS sjd
+ON jpf.job_id = sjd.job_id
+INNER JOIN skills_dim  AS sd
+ON sd.skill_id = sjd.skill_id
+WHERE 
+    job_title_short = 'Data Analyst' 
+    -- AND job_work_from_home = TRUE 
+    AND
+    salary_year_avg IS NOT NULL
+GROUP BY skills
+ORDER BY salary_avg DESC;
